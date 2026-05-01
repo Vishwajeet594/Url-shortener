@@ -247,6 +247,3 @@ The API returns simple and clear responses for common cases:
 - add expiration dates for short links
 - add tests with Jest and Supertest
 
-## Author
-
-Built as a student-friendly backend project for practice and portfolio use.
