@@ -232,7 +232,7 @@ The API returns simple and clear responses for common cases:
 - `404` when the short code does not exist
 - `500` for unexpected server errors
 
-## Why This Project Is Interview-Friendly
+## Why This Project Is User-Friendly
 
 - the folder structure is clean but not over-engineered
 - the code uses simple async/await flow
